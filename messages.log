@@ -1,0 +1,8 @@
+[PRODUCED] ts=1 | from=Alice | to=Bob | time=2026-04-27T19:41:28.109081 | msg=Oi Bob!
+[CONSUMED] ts=2 | consumer=Bob | from=Alice | time=2026-04-27T19:41:28.110115 | msg=Oi Bob!
+[PRODUCED] ts=3 | from=Alice | to=canal:noticias | time=2026-04-27T19:41:28.111015 | msg=Noticia!
+[CONSUMED] ts=4 | consumer=Carol | from=Alice | time=2026-04-27T19:41:28.111576 | msg=Noticia!
+[CONSUMED] ts=5 | consumer=Bob | from=Alice | time=2026-04-27T19:41:28.112071 | msg=Noticia!
+[PRODUCED] ts=6 | from=Carol | to=BROADCAST | time=2026-04-27T19:41:28.112471 | msg=Ola a todos!
+[CONSUMED] ts=7 | consumer=Alice | from=Carol | time=2026-04-27T19:41:28.112783 | msg=Ola a todos!
+[CONSUMED] ts=8 | consumer=Bob | from=Carol | time=2026-04-27T19:41:28.113276 | msg=Ola a todos!
